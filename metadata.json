@@ -1,0 +1,6 @@
+{
+  "name": "BloxVerse 3D",
+  "description": "Yuqori sifatli 3D grafikali Roblox olami: super qobiliyatlar, server skriptlari, 1000+ o'yinlar katalogi, do'stlar tizimi va real vaqtli multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
